@@ -1,6 +1,6 @@
 # PHP & Laravel Visualized
 
-[فارسی](README.fa.md) · **English**
+**[Open the interactive course ↗](https://mohammadjafari4786.github.io/PHP-Laravel-Visualized/)** · [فارسی](README.fa.md) · **English**
 
 An interactive course and searchable cheat sheet for **PHP 8.4 and Laravel 12**, available in English and Persian. Change an input, step through an isometric 3D diagram, and predict what the code will print. Then run the same example locally to check your reasoning.
 
@@ -8,7 +8,7 @@ An interactive course and searchable cheat sheet for **PHP 8.4 and Laravel 12**,
 
 ![Lesson 9 shows a minimum price of 20, the two array entries that survive filtering, and a final total of 100.](docs/arrays-en.png)
 
-## Start in your browser
+## Run a local copy
 
 1. Download the repository using **Code → Download ZIP** and extract it, or clone it.
 2. Open [`index.html`](index.html) in a modern browser. Keep `labs.zip` and `task-api.zip` beside it so the download links work.
